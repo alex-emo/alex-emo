@@ -7,20 +7,20 @@
 </p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=BeiyanYunyi&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=dark" alt="GitHub Stats" width="48%" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=BeiyanYunyi&langs_count=4&theme=dark&layout=compact" alt="Top Langs" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Alex-emo&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=dark" alt="GitHub Stats" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Alex-emo&langs_count=4&theme=dark&layout=compact" alt="Top Langs" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=BeiyanYunyi&theme=dark&hide_border=true" alt="Streak Stats" />
+  <img src="https://streak-stats.demolab.com?user=Alex-emo&theme=dark&hide_border=true" alt="Streak Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=BeiyanYunyi&theme=darkhub&no-frame=true&row=1&column=7" alt="Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Alex-emo&theme=darkhub&no-frame=true&row=1&column=7" alt="Trophies" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=BeiyanYunyi&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Alex-emo&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 <p align="center">
