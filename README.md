@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,arch,sqlite,py,neovim,linux,js,ts&theme=dark&perline=5" alt="My Skills" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,arch,sqlite,py,neovim,linux,js,ts,rust,go,lua,bash,git,docker,vim,vscode,arduino,raspberrypi,blender,godot,latex,regex,wasm,nix,kali,idea&theme=dark&perline=9" alt="My Skills" />
   </a>
 </p>
 
