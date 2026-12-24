@@ -32,6 +32,9 @@
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev Quote" />
 </p>
 
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
 <p align="center">
   <a href="https://blog.pum.org.cn">
     <img src="https://img.shields.io/badge/Blog-blog.pum.org.cn-0e75b6?style=flat&logo=rss&logoColor=white" alt="Blog" />
