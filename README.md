@@ -8,7 +8,7 @@
 <table align="center" border="0">
   <tr>
     <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=Alex-emo&show_icons=true&include_all_commits=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&theme=dark" width="100%" alt="Stats" />
+      <img src="https://github-readme-stats.vercel.app/api?username=Alex-emo&show_icons=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&theme=dark" width="100%" alt="Stats" />
     </td>
     <td align="center" width="50%">
       <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Alex-emo&langs_count=4&theme=dark&layout=compact" width="100%" alt="Top Langs" />
@@ -16,18 +16,10 @@
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Alex-emo&theme=dark" width="100%" alt="Summary Stats" />
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Alex-emo&theme=dark&utcOffset=8" width="100%" alt="Productive Time" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
       <img src="https://streak-stats.demolab.com?user=Alex-emo&theme=dark&hide_border=true" width="100%" alt="Streak" />
     </td>
     <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/Alex-emo/Alex-emo/main/generated/overview.svg" width="100%" alt="Code Overview" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Alex-emo&theme=dark&utcOffset=8" width="100%" alt="Productive Time" />
     </td>
   </tr>
 </table>
